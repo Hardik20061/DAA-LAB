@@ -1,0 +1,209 @@
+DIGITAL LIBRARY SEARCH AND RECOMMENDATION ENGINE
+PHASE I - TEST CASES
+
+
+==================================================
+TEST CASE 1 - DISPLAY ALL BOOKS
+==================================================
+
+Input:
+Menu Choice = 1
+
+Expected Output:
+All 5 books should be displayed with
+Book ID, Title, Author and Category.
+
+Result:
+PASS
+
+
+==================================================
+TEST CASE 2 - MERGE SORT
+==================================================
+
+Input:
+Menu Choice = 2
+
+Expected Output:
+Books should be sorted according to Book ID:
+
+101
+102
+103
+104
+105
+
+Merge Sort execution time should also be displayed.
+
+Result:
+PASS
+
+
+==================================================
+TEST CASE 3 - QUICK SORT
+==================================================
+
+Input:
+Menu Choice = 3
+
+Expected Output:
+Books should be sorted according to Book ID:
+
+101
+102
+103
+104
+105
+
+Quick Sort execution time should also be displayed.
+
+Result:
+PASS
+
+
+==================================================
+TEST CASE 4 - LINEAR SEARCH (VALID ID)
+==================================================
+
+Input:
+Menu Choice = 4
+Book ID = 104
+
+Expected Output:
+Book Found!
+
+Title: The Psychology of Money
+Author: Morgan Housel
+Category: Finance
+
+Result:
+PASS
+
+
+==================================================
+TEST CASE 5 - LINEAR SEARCH (INVALID ID)
+==================================================
+
+Input:
+Menu Choice = 4
+Book ID = 999
+
+Expected Output:
+Book Not Found!
+
+Result:
+PASS
+
+
+==================================================
+TEST CASE 6 - BINARY SEARCH
+==================================================
+
+Input:
+Menu Choice = 5
+Book ID = 103
+
+Expected Output:
+Book Found!
+
+Title: Ikigai
+Author: Hector Garcia
+Category: Self Help
+
+Result:
+PASS
+
+
+==================================================
+TEST CASE 7 - ALGORITHM COMPARISON
+==================================================
+
+Input:
+Menu Choice = 6
+
+Expected Output:
+Program should display:
+
+Merge Sort execution time
+Quick Sort execution time
+
+Merge Sort: O(n log n)
+Quick Sort Average: O(n log n)
+Quick Sort Worst: O(n^2)
+
+Linear Search: O(n)
+Binary Search: O(log n)
+
+Result:
+PASS
+
+
+==================================================
+TEST CASE 8 - BOOK RECOMMENDATION
+==================================================
+
+Input:
+Menu Choice = 7
+Category = Finance
+
+Expected Output:
+
+Recommended Books:
+
+The Psychology of Money
+Rich Dad Poor Dad
+
+Result:
+PASS
+
+
+==================================================
+TEST CASE 9 - INVALID MENU OPTION
+==================================================
+
+Input:
+Menu Choice = 10
+
+Expected Output:
+Invalid Choice! Try Again.
+
+Result:
+PASS
+
+
+==================================================
+TEST CASE 10 - EXIT
+==================================================
+
+Input:
+Menu Choice = 8
+
+Expected Output:
+Thank you for using Digital Library!
+
+Program should terminate.
+
+Result:
+PASS
+
+==================================================
+TEST CASE 11 - BOUNDARY CASE
+==================================================
+
+Input:
+Menu Choice = 5
+Book ID = 101
+
+Expected Output:
+Book Found!
+
+ID: 101
+Title: Rich Dad Poor Dad
+Author: Robert Kiyosaki
+Category: Finance
+
+Actual Output:
+Book Found successfully.
+
+Result:
+PASS

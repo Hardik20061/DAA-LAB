@@ -1,0 +1,39 @@
+DIGITAL LIBRARY SEARCH AND RECOMMENDATION ENGINE
+PHASE I - WORKFLOW
+
+
+                START
+                  |
+                  v
+        +---------------------+
+        |   DIGITAL LIBRARY   |
+        |        MENU         |
+        +---------------------+
+                  |
+                  v
+        User Selects an Option
+                  |
+        +---------+---------+
+        |         |         |
+        v         v         v
+     Display     Sort      Search
+      Books      Books      Book
+                  |          |
+             +----+----+  +--+---+
+             |         |  |      |
+           Merge      Quick Linear Binary
+            Sort       Sort Search Search
+
+                  |
+                  v
+        Compare Algorithms
+                  |
+                  v
+        Recommend Books
+        Based on Category
+                  |
+                  v
+               EXIT
+                  |
+                  v
+                 END

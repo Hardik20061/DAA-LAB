@@ -1,0 +1,141 @@
+DIGITAL LIBRARY SEARCH AND RECOMMENDATION ENGINE
+PHASE I - PSEUDOCODE
+
+
+==================================================
+1. MERGE SORT
+==================================================
+
+Algorithm MergeSort(books, left, right)
+
+1. If left < right
+2.     Find middle position
+       mid = (left + right) / 2
+
+3.     Apply MergeSort on the left half
+
+4.     Apply MergeSort on the right half
+
+5.     Merge the two sorted halves
+
+6. End If
+
+7. End
+
+
+==================================================
+2. QUICK SORT
+==================================================
+
+Algorithm QuickSort(books, low, high)
+
+1. If low < high
+
+2.     Select the last Book ID as pivot
+
+3.     Partition the books around the pivot
+
+4.     Put the pivot at its correct position
+
+5.     Apply QuickSort on the left part
+
+6.     Apply QuickSort on the right part
+
+7. End If
+
+8. End
+
+
+==================================================
+3. LINEAR SEARCH
+==================================================
+
+Algorithm LinearSearch(books, size, targetID)
+
+1. Start from the first book
+
+2. For i = 0 to size - 1
+
+3.     If books[i].ID = targetID
+
+4.         Return i
+
+5.     End If
+
+6. End For
+
+7. Return -1
+
+8. End
+
+
+==================================================
+4. BINARY SEARCH
+==================================================
+
+Algorithm BinarySearch(books, size, targetID)
+
+1. Make sure books are sorted according to Book ID
+
+2. Set low = 0
+
+3. Set high = size - 1
+
+4. While low <= high
+
+5.     Set mid = (low + high) / 2
+
+6.     If books[mid].ID = targetID
+
+7.         Return mid
+
+8.     Else If books[mid].ID < targetID
+
+9.         Set low = mid + 1
+
+10.    Else
+
+11.        Set high = mid - 1
+
+12.    End If
+
+13. End While
+
+14. Return -1
+
+15. End
+
+
+==================================================
+5. BOOK RECOMMENDATION
+==================================================
+
+Algorithm RecommendBooks(books, size, category)
+
+1. Ask the user to select a preferred category
+
+2. Set found = false
+
+3. For i = 0 to size - 1
+
+4.     If books[i].category = category
+
+5.         Display Book ID
+
+6.         Display Book Title
+
+7.         Display Book Author
+
+8.         Set found = true
+
+9.     End If
+
+10. End For
+
+11. If found = false
+
+12.     Display "No books found in this category"
+
+13. End If
+
+14. End
